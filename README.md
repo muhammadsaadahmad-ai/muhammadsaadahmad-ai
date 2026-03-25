@@ -9,7 +9,7 @@
 > Operator  : Muhammad Saad Ahmad
 > Location  : Pakistan
 > Status    : Building. Learning. Deploying.
-> Objective : Army Intelligence / Military Cyber Operations
+> Objective : Cyber Operations
 ```
 
 ---
