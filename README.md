@@ -1,6 +1,6 @@
 # Muhammad Saad Ahmad
 
-**Cybersecurity Student · FAST NUCES · Aspiring Army Intelligence Cyber Analyst**
+**Cybersecurity Student · FAST NUCES **
 
 ---
 
